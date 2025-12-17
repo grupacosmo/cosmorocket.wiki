@@ -27,7 +27,7 @@ When asked for the name of the project, write *boards*:
 
 Press Enter.
 
-### 4. Configuring the project
+### 4. Configure the project
 IDE files are now generated. If you want to use git version control and modify the project inside our repository, you can now move the *.vscode* folder back to the repo folder and open the project there.
 
 Open the project folder (*boards*) with VS Code. Click at the *esp32* button at the bottom of the screen:  
