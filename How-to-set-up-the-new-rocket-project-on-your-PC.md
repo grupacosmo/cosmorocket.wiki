@@ -50,7 +50,7 @@ You have now two options:
 * You can now open the folder previously chosen for the project creation in VS Code (in my case, its *Programming/tmp/boards*).  
 * If you want to use git version control and modify the project inside our repository, you can now move the contents of the temporary *boards* folder back into the repository *boards* folder, replacing or skipping existing files.
 In my case it is done with the command:  
-```cp -n -r Programming/tmp/boards Programming/cosmorocket/boards```
+```cp -n -r Programming/tmp/boards Programming/cosmorocket/```
 
 After opening the imported project folder in VS Code, click at the *esp32* button at the bottom of the screen:  
 <img width="93" height="30" alt="Screenshot_20251217_223845" src="https://github.com/user-attachments/assets/aaa84edf-a66a-4ea1-b655-c2737a888792" />
